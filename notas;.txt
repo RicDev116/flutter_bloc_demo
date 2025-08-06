@@ -1,0 +1,7 @@
+notas;
+
+📌 Punto clave: BLoC separa la UI (widgets) de la lógica (eventos y estados), lo que permite una arquitectura predecible, fácil de testear y escalar.
+Elemento	Responsabilidad
+Bloc	    Contiene la lógica del negocio y reacciona a eventos
+Event	    Representa acciones del usuario o del sistema
+State	    Representa cómo se debe ver la UI en ese momento
